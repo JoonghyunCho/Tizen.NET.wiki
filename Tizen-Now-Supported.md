@@ -1,6 +1,7 @@
 ## Tizen Now Supported
 
-Tizen now joins as one of the target platforms you can reach with .NET MAUI! Visit [Tizen .NET introduction]( https://github.com/Samsung/Tizen.NET) to get started. The beautiful MAUI samples have always been running on Tizen TV.
+Tizen now joins as one of the target platforms you can reach with .NET MAUI! Visit [Tizen .NET introduction]( https://github.com/Samsung/Tizen.NET) to get started. The beautiful MAUI samples have always been running on Tizen TV. 
+Tizen will be added to the MAUI single project templates.
 
 
 - [HelloMaui](https://github.com/dotnet/maui-samples/tree/main/archive/HelloMaui)
