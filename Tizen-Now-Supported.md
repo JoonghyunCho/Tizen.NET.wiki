@@ -11,4 +11,5 @@ Tizen now joins as one of the target platforms you can reach with .NET MAUI! Vis
 
 - .NET Podcast
  <img width="640" src="https://user-images.githubusercontent.com/10704816/158310833-2aca5631-43c5-4435-a019-51ac93495b6c.gif" />
+ <img width="640" src="https://user-images.githubusercontent.com/20968023/158511165-428eac0b-77ed-48c2-99d2-d630272c95c5.gif" />
 
