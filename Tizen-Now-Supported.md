@@ -3,6 +3,7 @@
 Tizen now joins as one of the target platforms you can reach with .NET MAUI! Visit [Tizen .NET introduction]( https://github.com/Samsung/Tizen.NET) to get started. The beautiful MAUI samples have always been running on Tizen TV. 
 Tizen will be added to the MAUI single project templates.
 
+> Tizen TV Emulator embedding .NET6 is not officially released yet.
 
 - [HelloMaui](https://github.com/dotnet/maui-samples/tree/main/archive/HelloMaui)
  <img width="640" src="https://user-images.githubusercontent.com/10704816/158310880-08539fb9-df14-422c-a0e6-328d058f94e8.gif" />
