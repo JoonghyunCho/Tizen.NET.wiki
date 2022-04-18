@@ -3,7 +3,7 @@
 
 This topic describes how to flash Tizen on SD card with or without IoT Setup Manager and setting up Raspberry Pi 3 or 4.
 
-### Downloading Image Files
+## Download Image Files
 
 1. Download Tizen images
     1) Boot Imges
@@ -19,8 +19,9 @@ Please visit to the link below and download Raspberry Pi 3/4(6.5) Plugin.
 
 ![image](https://user-images.githubusercontent.com/14328614/163745724-758f756f-c9a9-414f-8be4-32fe7ace82a7.png)
 
-Unzip the download file and copy .....
+Unzip the download file.
 
+## Flashing SD card
 ### Flashing SD card using IoT Setup Manager
 
 1. Connect Micro SD card to computer
@@ -53,3 +54,75 @@ Create a new profile with a proper name, target and path like above.
 
 5. Put SD card to Raspberry PI
     - Put SD card to Raspberry PI (Micro SD card slot) and turn on Raspberry PI.
+
+
+### Flashing SD card using a script
+You can also flash the SD card through command-line in Linux computer instead of using IoT Setup Manager. To flash the SD card for Raspberry Pi 3 or 4 without IoT Setup Manager:
+1. Complete the following prerequisites:
+    1) Install the pv package in the Linux computer:
+    ```
+        $ sudo apt-get install pv
+    ```
+    2) Ensure that you have an SD card of 8 GB or more.
+    3) Verify whether the binary image files are in your computer.
+    4) Fusing-script for Raspberry Pi (fusing script is same for RPI3 and RPI4):
+    ```
+    $ wget https://git.tizen.org/cgit/platform/kernel/u-boot/plain/scripts/tizen/sd_fusing_rpi3.sh?h=tizen --output-document=sd_fusing_rpi3.sh
+    $ chmod 755 sd_fusing_rpi3.sh
+    ```
+
+2. Flash the SD card to ensure it is ready to be used for Tizen:
+    1. Insert an SD card to the Linux computer and verify its device node.
+
+    > Note
+    > To verify the device node:
+    > 1. Run the following command before inserting the SD card into the Linux computer:
+    >     ```       
+    >     $ ls -al /dev/sd*
+    >     ```
+    >     For example:
+    >     ```
+    >     $ ls -al /dev/sd*
+    >     brw-rw---- 1 root disk 8, 0  9 18 09:08 /dev/sda
+    >     brw-rw---- 1 root disk 8, 1  9 18 09:08 /dev/sda1
+    >     brw-rw---- 1 root disk 8, 2  9 18 09:08 /dev/sda2
+    >     brw-rw---- 1 root disk 8, 5  9 18 09:08 /dev/sda5
+    > 2. Insert the SD card and type the same command again:
+    >
+    >     ```
+    >     $ ls -al /dev/sd*
+    >     ```
+    >     For example:
+    >     ```
+    >     $ ls -al /dev/sd*
+    >     ```
+    >     brw-rw---- 1 root disk 8,  0  9 18 09:08 /dev/sda
+    >     brw-rw---- 1 root disk 8,  1  9 18 09:08 /dev/sda1
+    >     brw-rw---- 1 root disk 8,  2  9 18 09:08 /dev/sda2
+    >     brw-rw---- 1 root disk 8,  5  9 18 09:08 /dev/sda5
+    >     brw-rw---- 1 root disk 8, 16  9 22 14:59 /dev/sdb
+    >     brw-rw---- 1 root disk 8, 17  9 22 14:59 /dev/sdb1
+    >     brw-rw---- 1 root disk 8, 18  9 22 14:59 /dev/sdb2
+    >     brw-rw---- 1 root disk 8, 19  9 22 14:59 /dev/sdb3
+    >     brw-rw---- 1 root disk 8, 20  9 22 14:59 /dev/sdb4
+    >     brw-rw---- 1 root disk 8, 21  9 22 14:59 /dev/sdb5
+    >     brw-rw---- 1 root disk 8, 22  9 22 14:59 /dev/sdb6
+    >     brw-rw---- 1 root disk 8, 23  9 22 14:59 /dev/sdb7
+    >     The new `sdX` node (where X is a letter) is the device node for the SD card.
+    > 
+    >     In this example, the device node for the SD card is `sdb`.
+
+    2. Run the following commands:
+    ```
+    $ sudo ./sd_fusing_rpi3.sh -d <SD card device node> --format
+    $ sudo ./sd_fusing_rpi3.sh -d <SD card device node> -b <Boot Image path> <Platform Image path>
+    ```
+    For example:
+    ```
+    $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb
+    $ sudo ./sd_fusing_rpi3.sh -d /dev/sdb -b tizen-unified_20201007.2_iot-boot-armv7l-rpi3.tar.gz tizen-unified_20201007.2_iot-headed-3parts-armv7l-rpi.tar.gz
+    ```
+  3. Open the Smart Development Bridge (SDB) connection. For more information, see [Set up Raspberry Pi 3 or 4]().
+
+    > Note
+    > Repeat sdb connect 192.168.1.11 in the Linux shell (Linux) or the command window (Windows) whenever you power cycle the device, in order to reconnect the SDB tool. 
