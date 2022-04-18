@@ -7,19 +7,19 @@ This topic describes how to flash Tizen on SD card with or without IoT Setup Man
 
 1. Download Tizen images
     1) Boot Imges
-        - RPI 4: [Link]
-        - RPI 3: [Link]
+        - RPI 4: [tizen-unified_20220418.1_tizen-boot-armv7l-rpi4.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi4/)
+        - RPI 3: [tizen-unified_20220418.1_tizen-boot-armv7l-rpi3.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi3/)
     2) Platform Images
-        - Headed Image: 
-        - Headless Image:
+        - Headed Image: IoT device with a display [tizen-unified_20220418.1_tizen-headed-armv7l.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-headed-armv7l/)
+        - Headless Image: IoT device without a display [tizen-unified_20220418.1_tizen-headless-armv7l.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-headless-armv7l/)
 
 2. Download Plugin
 Plugin needs to be installed to use Wifi.
-Please visit to the link below and download Raspberry Pi 3/4(6.5) Plugin.
+Please visit to the [link](http://developer.samsung.com/tizendevice/firmware) and download Raspberry Pi 3/4(6.5) Plugin.
 
-![image](https://user-images.githubusercontent.com/14328614/163745724-758f756f-c9a9-414f-8be4-32fe7ace82a7.png)
+    ![image](https://user-images.githubusercontent.com/14328614/163745724-758f756f-c9a9-414f-8be4-32fe7ace82a7.png)
 
-Unzip the download file.
+    Unzip the download file.
 
 ## Flashing SD card
 ### Flashing SD card using IoT Setup Manager
@@ -125,4 +125,4 @@ You can also flash the SD card through command-line in Linux computer instead of
   3. Open the Smart Development Bridge (SDB) connection. For more information, see [Set up Raspberry Pi 3 or 4]().
 
     > Note
-    > Repeat sdb connect 192.168.1.11 in the Linux shell (Linux) or the command window (Windows) whenever you power cycle the device, in order to reconnect the SDB tool. 
+    > Repeat `sdb connect 192.168.1.11` in the Linux shell (Linux) or the command window (Windows) whenever you power cycle the device, in order to reconnect the SDB tool. 
