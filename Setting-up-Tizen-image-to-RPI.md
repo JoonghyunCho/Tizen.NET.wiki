@@ -23,6 +23,7 @@ Please visit to the [link](http://developer.samsung.com/tizendevice/firmware) an
 
 ## Flashing SD card
 ### Flashing SD card using IoT Setup Manager
+> You can install IoT Setup Manager through Tizen Studio Package manager.
 
 1. Connect Micro SD card to computer
 
