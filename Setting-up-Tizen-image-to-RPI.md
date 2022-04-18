@@ -83,10 +83,10 @@ You can also flash the SD card through command-line in Linux computer instead of
     >     For example:
     >     ```
     >     $ ls -al /dev/sd*
-    >     brw-rw---- 1 root disk 8, 0  9 18 09:08 /dev/sda
-    >     brw-rw---- 1 root disk 8, 1  9 18 09:08 /dev/sda1
-    >     brw-rw---- 1 root disk 8, 2  9 18 09:08 /dev/sda2
-    >     brw-rw---- 1 root disk 8, 5  9 18 09:08 /dev/sda5
+    >     brw-rw---- 1 root disk 8, 0  9 18 09:08 /dev/sda <br/>
+    >     brw-rw---- 1 root disk 8, 1  9 18 09:08 /dev/sda1<br/>
+    >     brw-rw---- 1 root disk 8, 2  9 18 09:08 /dev/sda2<br/>
+    >     brw-rw---- 1 root disk 8, 5  9 18 09:08 /dev/sda5<br/>
     > 2. Insert the SD card and type the same command again:
     >
     >     ```
@@ -96,18 +96,18 @@ You can also flash the SD card through command-line in Linux computer instead of
     >     ```
     >     $ ls -al /dev/sd*
     >     ```
-    >     brw-rw---- 1 root disk 8,  0  9 18 09:08 /dev/sda
-    >     brw-rw---- 1 root disk 8,  1  9 18 09:08 /dev/sda1
-    >     brw-rw---- 1 root disk 8,  2  9 18 09:08 /dev/sda2
-    >     brw-rw---- 1 root disk 8,  5  9 18 09:08 /dev/sda5
-    >     brw-rw---- 1 root disk 8, 16  9 22 14:59 /dev/sdb
-    >     brw-rw---- 1 root disk 8, 17  9 22 14:59 /dev/sdb1
-    >     brw-rw---- 1 root disk 8, 18  9 22 14:59 /dev/sdb2
-    >     brw-rw---- 1 root disk 8, 19  9 22 14:59 /dev/sdb3
-    >     brw-rw---- 1 root disk 8, 20  9 22 14:59 /dev/sdb4
-    >     brw-rw---- 1 root disk 8, 21  9 22 14:59 /dev/sdb5
-    >     brw-rw---- 1 root disk 8, 22  9 22 14:59 /dev/sdb6
-    >     brw-rw---- 1 root disk 8, 23  9 22 14:59 /dev/sdb7
+    >     brw-rw---- 1 root disk 8,  0  9 18 09:08 /dev/sda<br/>
+    >     brw-rw---- 1 root disk 8,  1  9 18 09:08 /dev/sda1<br/>
+    >     brw-rw---- 1 root disk 8,  2  9 18 09:08 /dev/sda2<br/>
+    >     brw-rw---- 1 root disk 8,  5  9 18 09:08 /dev/sda5<br/>
+    >     brw-rw---- 1 root disk 8, 16  9 22 14:59 /dev/sdb<br/>
+    >     brw-rw---- 1 root disk 8, 17  9 22 14:59 /dev/sdb1<br/>
+    >     brw-rw---- 1 root disk 8, 18  9 22 14:59 /dev/sdb2<br/>
+    >     brw-rw---- 1 root disk 8, 19  9 22 14:59 /dev/sdb3<br/>
+    >     brw-rw---- 1 root disk 8, 20  9 22 14:59 /dev/sdb4<br/>
+    >     brw-rw---- 1 root disk 8, 21  9 22 14:59 /dev/sdb5<br/>
+    >     brw-rw---- 1 root disk 8, 22  9 22 14:59 /dev/sdb6<br/>
+    >     brw-rw---- 1 root disk 8, 23  9 22 14:59 /dev/sdb7<br/>
     >     The new `sdX` node (where X is a letter) is the device node for the SD card.
     > 
     >     In this example, the device node for the SD card is `sdb`.
