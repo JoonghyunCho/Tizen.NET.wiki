@@ -4,8 +4,8 @@
 This topic describes how to flash Tizen on SD card with or without IoT Setup Manager and setting up Raspberry Pi 3 or 4.
 
 ## Download Image Files
-
-1. Download Tizen images
+1. Download Tizen images<br/>
+    Download a proper boot image and a platform image.
     1) Boot Imges
         - RPI 4: [tizen-unified_20220418.1_tizen-boot-armv7l-rpi4.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi4/)
         - RPI 3: [tizen-unified_20220418.1_tizen-boot-armv7l-rpi3.tar.gz](http://download.tizen.org/snapshots/tizen/unified/latest/images/standard/tizen-boot-armv7l-rpi3/)
